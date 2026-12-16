@@ -1,3 +1,11 @@
+//Starting with Java Script.
+//Commiting to GitHUb each day is the goal.
+//Learning new is the goal.
+
+
+
+
+
 console.log("HELLO WORLD");
 
 name = "TONY STARK";
