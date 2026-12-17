@@ -19,3 +19,6 @@ created by the browser.
 
 
 // Dynamic changes are the changes which are to be done by some user interaction not in the real code 
+
+
+// Revised the basics and DOM
