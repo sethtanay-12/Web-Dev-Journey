@@ -45,5 +45,17 @@ Properties:
 2. div.setAttribute("id", "newid")
 3. div.style (return the style of the element)
 4. div.style.backgroundColor = "red" (we cna directly change the style of an element directly from js)
-5. 
 */
+
+// Insert Elements
+
+let newBtn = document.createElement("button") // to create a new button or any tag we wish to
+newBtn.innerText = "Click me!" // made the button say "Click me!"
+
+let div = document.querySelector("div");
+div.append(newBtn); // append adds the tag to the end of the element if we see as a tree
+div.prepend(newBtn); // adds the tag to the front of the element if we see as a tree
+div.before(newBtn); // outside but just before the choosen element
+div.after(newBtn); // outside but just after the choosen element
+
+div.remove // remove the element
