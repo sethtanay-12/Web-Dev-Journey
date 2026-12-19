@@ -2,10 +2,10 @@
 // improves readibility,modularity,browser caching
 
 
-// we link our js file in the HTML by adding <script>src="script.js"<script>, either in the head tag or just before the body tag ends
+// we link our js file in the HTML by adding <script>src="script.js"<script>, either in the head tag(not preferred becuase the js code will be loaded first adn we cannot access our html code ) or just before the body tag ends(more preferable)
 
 
-// Window object : the window object is a window in the browser, it is a browsers object(not js)&is automatically created globally by the browser
+// Window object : the window object is a window in the browser, it is a browsers object(not js)& is automatically created globally by the browser
 
 // What is DOM??
 /*
