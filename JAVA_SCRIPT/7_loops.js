@@ -46,3 +46,15 @@ const student = {
 for(let i in student){// prints the value of the keys
     console.log(i);
 }
+
+// for each loop
+
+const fruits = ["apple", "banana", "cherry"];
+
+fruits.forEach((fruit) => {
+  console.log(fruit);
+});
+// Output:
+// apple
+// banana
+// cherry

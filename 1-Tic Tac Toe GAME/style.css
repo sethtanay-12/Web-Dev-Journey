@@ -34,7 +34,7 @@ body {
     box-shadow: 0 0 1rem rgba(0,0,0,0.3);
     font-size: 6vmin;
     color: #b0413e;
-
+    background-color: #ffffc7;
 }
 
 #resetBTN{
@@ -43,6 +43,30 @@ body {
     background-color: #191913;
     color: #fff;
     border-radius: 1rem;
+    border: none;   
+}
+
+
+#newBTN{
+    padding: 1rem;
+    font-size: 1.2rem;
+    background-color: #191913;
+    color: #fff;
+    border-radius: 1rem;
     border: none;
-    
+}
+
+
+#msg{
+    color: #ffffc7;
+    font-size: 8vmin;
+
+}
+
+.msg-container{
+    height: 40vmin;
+}
+
+.hide{
+    display: none;
 }
