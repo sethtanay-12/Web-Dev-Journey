@@ -7,4 +7,26 @@
 
 body{
     background-color: #283618;
+    font-family: sans-serif;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+header {
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.header {
+    color: #FEFAE0;
+    font-family: sans-serif;
+    font-weight: normal;
+}
+
+#Semplanner{
+    
 }
