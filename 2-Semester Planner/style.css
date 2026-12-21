@@ -60,7 +60,9 @@ header {
 .card {
     background-color: #606C38;
     padding: 3rem;
-    min-height: 300px;            
+    min-height: 300px;
+    border-radius: 2rem; 
+    box-shadow: 0px 4px 10px #FEFAE033;           
 }
 
 .card-top {
