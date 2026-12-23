@@ -36,7 +36,7 @@ function loadSentence() {
     paintLetters();
 }
 
-function paintLetters() {
+function paintLetters() { 
     const typed = typingInput.value;
     const letters = sentenceBox.querySelectorAll("span");
     let mistakes = 0;
