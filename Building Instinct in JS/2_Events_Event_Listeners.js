@@ -25,3 +25,16 @@
 // inp.addEventListener("input", function (e) {
 //     console.log(e.target.value);  // prints the input as a whole sentence in the log not single
 // }); 
+
+// let val = document.querySelector("h1")
+// window.addEventListener("keydown" , function (e) {
+//     val.innerText = e.key;
+// }) (event listener from the window itself)
+
+
+// let click = document.querySelector("#fakebtn");
+// let fileinp = document.querySelector("#fileinp")
+
+// click.addEventListener("click" , () => {
+//     fileinp.click(); (we can click the input tag without clicking on it directly)
+// })

@@ -1,0 +1,56 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Gilroy";
+}
+
+body,html{
+    width: 100%;
+    height: 100%;
+}
+
+/* #input{
+    width: 100%;
+    height: 100%;
+    background-color: #222;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+h1{
+    font-size: 10rem;
+    font-weight: 100;
+    color: #555;
+} */
+
+
+
+/* #input{
+    width: 100%;
+    height: 100%;
+    background-color: #222;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+}
+
+input{
+    display: none;
+    color: #555;
+}
+
+#fakebtn {
+    background-color: red;
+    padding: 12px 22px;
+    border-radius: 50px;
+    color: white;
+}
+
+#fakebtn:hover {
+    background-color: #222;
+    cursor: pointer;
+} */
+
+
