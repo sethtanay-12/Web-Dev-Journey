@@ -38,3 +38,43 @@
 // click.addEventListener("click" , () => {
 //     fileinp.click(); (we can click the input tag without clicking on it directly)
 // })
+
+
+// Event Bubbling
+
+
+// let nav = document.querySelector("#nav");
+
+// nav.addEventListener("click" , function(){
+//     alert("Clicked")
+// }) (even if click the childs for eg the <a> or the <button> tag then also the event of the parent will be raised if ther eis no event listner to the child)
+
+// Event capturing
+
+// let a = document.querySelector("#a")
+
+// let b = document.querySelector("#b")
+
+// let c = document.querySelector("#c")
+
+// let btn = document.querySelector("button")
+
+// btn.addEventListener("click" , function () {
+//     console.log("Button clicked")
+// })
+
+
+// c.addEventListener("click" , function () {
+//     console.log("c clicked")
+// })
+
+
+// b.addEventListener("click" , function () {
+//     console.log("b clicked")
+// })
+
+
+// a.addEventListener("click" , function () {
+//     console.log("a clicked")
+// }, true) (we just add true here)
+
